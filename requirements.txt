@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+httpx
+pynacl
+rfc8785
+python-multipart
+anthropic

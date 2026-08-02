@@ -1,0 +1,290 @@
+[
+  {
+    "id": 1,
+    "name": "Himalaya Purifying Face Wash",
+    "category": "Face Wash",
+    "price_inr": 149,
+    "rating": 4.4,
+    "reviews": 4057
+  },
+  {
+    "id": 2,
+    "name": "Cetaphil Brightening Face Wash",
+    "category": "Face Wash",
+    "price_inr": 249,
+    "rating": 4.4,
+    "reviews": 8980
+  },
+  {
+    "id": 3,
+    "name": "Mamaearth Purifying Face Wash",
+    "category": "Face Wash",
+    "price_inr": 549,
+    "rating": 3.9,
+    "reviews": 533
+  },
+  {
+    "id": 4,
+    "name": "Plum Purifying Face Wash",
+    "category": "Face Wash",
+    "price_inr": 280,
+    "rating": 3.6,
+    "reviews": 479
+  },
+  {
+    "id": 5,
+    "name": "Minimalist Aloe Face Wash",
+    "category": "Face Wash",
+    "price_inr": 280,
+    "rating": 4.3,
+    "reviews": 8973
+  },
+  {
+    "id": 6,
+    "name": "WOW Niacinamide Face Wash",
+    "category": "Face Wash",
+    "price_inr": 280,
+    "rating": 3.9,
+    "reviews": 4602
+  },
+  {
+    "id": 7,
+    "name": "Neutrogena Gentle Face Wash",
+    "category": "Face Wash",
+    "price_inr": 799,
+    "rating": 4.5,
+    "reviews": 6969
+  },
+  {
+    "id": 8,
+    "name": "Garnier Vitamin C Face Wash",
+    "category": "Face Wash",
+    "price_inr": 299,
+    "rating": 3.4,
+    "reviews": 5559
+  },
+  {
+    "id": 9,
+    "name": "Pond's Purifying Face Wash",
+    "category": "Face Wash",
+    "price_inr": 199,
+    "rating": 3.8,
+    "reviews": 5926
+  },
+  {
+    "id": 10,
+    "name": "Simple Vitamin C Face Wash",
+    "category": "Face Wash",
+    "price_inr": 549,
+    "rating": 3.6,
+    "reviews": 756
+  },
+  {
+    "id": 11,
+    "name": "Nivea Charcoal Moisturizer",
+    "category": "Moisturizer",
+    "price_inr": 499,
+    "rating": 3.4,
+    "reviews": 6246
+  },
+  {
+    "id": 12,
+    "name": "Cetaphil Purifying Moisturizer",
+    "category": "Moisturizer",
+    "price_inr": 499,
+    "rating": 3.7,
+    "reviews": 5970
+  },
+  {
+    "id": 13,
+    "name": "Neutrogena Tea Tree Moisturizer",
+    "category": "Moisturizer",
+    "price_inr": 280,
+    "rating": 4.3,
+    "reviews": 795
+  },
+  {
+    "id": 14,
+    "name": "Plum Brightening Moisturizer",
+    "category": "Moisturizer",
+    "price_inr": 799,
+    "rating": 3.7,
+    "reviews": 1352
+  },
+  {
+    "id": 15,
+    "name": "Minimalist Brightening Moisturizer",
+    "category": "Moisturizer",
+    "price_inr": 199,
+    "rating": 3.8,
+    "reviews": 7473
+  },
+  {
+    "id": 16,
+    "name": "Mamaearth Vitamin C Moisturizer",
+    "category": "Moisturizer",
+    "price_inr": 249,
+    "rating": 3.8,
+    "reviews": 3477
+  },
+  {
+    "id": 17,
+    "name": "Olay Oil-Control Moisturizer",
+    "category": "Moisturizer",
+    "price_inr": 699,
+    "rating": 4.7,
+    "reviews": 1214
+  },
+  {
+    "id": 18,
+    "name": "Ponds Tea Tree Moisturizer",
+    "category": "Moisturizer",
+    "price_inr": 599,
+    "rating": 3.5,
+    "reviews": 4055
+  },
+  {
+    "id": 19,
+    "name": "La Shield Hydrating Sunscreen",
+    "category": "Sunscreen",
+    "price_inr": 449,
+    "rating": 3.8,
+    "reviews": 9170
+  },
+  {
+    "id": 20,
+    "name": "Minimalist Brightening Sunscreen",
+    "category": "Sunscreen",
+    "price_inr": 599,
+    "rating": 3.7,
+    "reviews": 961
+  },
+  {
+    "id": 21,
+    "name": "Aqualogica Brightening Sunscreen",
+    "category": "Sunscreen",
+    "price_inr": 149,
+    "rating": 4.5,
+    "reviews": 6617
+  },
+  {
+    "id": 22,
+    "name": "Dot & Key Oil-Control Sunscreen",
+    "category": "Sunscreen",
+    "price_inr": 199,
+    "rating": 3.5,
+    "reviews": 9337
+  },
+  {
+    "id": 23,
+    "name": "Neutrogena Vitamin C Sunscreen",
+    "category": "Sunscreen",
+    "price_inr": 280,
+    "rating": 4.2,
+    "reviews": 6527
+  },
+  {
+    "id": 24,
+    "name": "Lakme Charcoal Sunscreen",
+    "category": "Sunscreen",
+    "price_inr": 249,
+    "rating": 3.6,
+    "reviews": 4085
+  },
+  {
+    "id": 25,
+    "name": "Dove Aloe Shampoo",
+    "category": "Shampoo",
+    "price_inr": 499,
+    "rating": 3.6,
+    "reviews": 9622
+  },
+  {
+    "id": 26,
+    "name": "Mamaearth Niacinamide Shampoo",
+    "category": "Shampoo",
+    "price_inr": 549,
+    "rating": 3.8,
+    "reviews": 3638
+  },
+  {
+    "id": 27,
+    "name": "WOW Hydrating Shampoo",
+    "category": "Shampoo",
+    "price_inr": 499,
+    "rating": 4.0,
+    "reviews": 816
+  },
+  {
+    "id": 28,
+    "name": "Tresemme Purifying Shampoo",
+    "category": "Shampoo",
+    "price_inr": 249,
+    "rating": 4.2,
+    "reviews": 6961
+  },
+  {
+    "id": 29,
+    "name": "Pantene Tea Tree Shampoo",
+    "category": "Shampoo",
+    "price_inr": 199,
+    "rating": 3.8,
+    "reviews": 7713
+  },
+  {
+    "id": 30,
+    "name": "Head & Shoulders Aloe Shampoo",
+    "category": "Shampoo",
+    "price_inr": 299,
+    "rating": 4.8,
+    "reviews": 233
+  },
+  {
+    "id": 31,
+    "name": "Minimalist Purifying Serum",
+    "category": "Serum",
+    "price_inr": 599,
+    "rating": 4.6,
+    "reviews": 4416
+  },
+  {
+    "id": 32,
+    "name": "The Ordinary Vitamin C Serum",
+    "category": "Serum",
+    "price_inr": 199,
+    "rating": 3.7,
+    "reviews": 2636
+  },
+  {
+    "id": 33,
+    "name": "Dot & Key Charcoal Serum",
+    "category": "Serum",
+    "price_inr": 149,
+    "rating": 4.7,
+    "reviews": 4360
+  },
+  {
+    "id": 34,
+    "name": "Plum Aloe Serum",
+    "category": "Serum",
+    "price_inr": 799,
+    "rating": 3.5,
+    "reviews": 1788
+  },
+  {
+    "id": 35,
+    "name": "Mamaearth Oil-Control Serum",
+    "category": "Serum",
+    "price_inr": 599,
+    "rating": 4.0,
+    "reviews": 3303
+  },
+  {
+    "id": 36,
+    "name": "Olay Hydrating Serum",
+    "category": "Serum",
+    "price_inr": 349,
+    "rating": 4.4,
+    "reviews": 8882
+  }
+]
